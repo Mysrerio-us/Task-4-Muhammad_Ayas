@@ -1,0 +1,3 @@
+# This file ensures git tracks the models/ directory.
+# Model weights are downloaded automatically at runtime.
+# See src/detection/model_loader.py for download logic.

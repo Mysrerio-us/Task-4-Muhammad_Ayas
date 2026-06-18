@@ -1,0 +1,24 @@
+# ── VisionAI Project 4 — Python Dependencies ─────────────────────────────────
+# Install:  pip install -r requirements.txt
+#
+# NOTE: Tesseract OCR engine must be installed separately:
+#   Windows : https://github.com/UB-Mannheim/tesseract/wiki
+#   macOS   : brew install tesseract
+#   Ubuntu  : sudo apt install tesseract-ocr
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Core OCR
+pytesseract>=0.3.10
+
+# Image handling
+Pillow>=10.0.0
+
+# Computer Vision (pre-processing + object detection)
+opencv-python>=4.8.0
+
+# Numerical operations
+numpy>=1.24.0
+
+# ── Development & testing (optional) ─────────────────────────────────────────
+pytest>=7.4.0
+pytest-cov>=4.1.0

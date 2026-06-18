@@ -1,0 +1,2 @@
+# Runtime output files (logs, annotated images) are saved here.
+# This directory is excluded from git via .gitignore.
